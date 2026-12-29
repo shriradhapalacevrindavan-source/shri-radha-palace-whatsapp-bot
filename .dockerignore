@@ -1,0 +1,9 @@
+node_modules
+cloudflare
+test
+*.md
+.env
+auth
+state.json
+audit.jsonl
+config.json
